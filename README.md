@@ -66,6 +66,7 @@ The tool you write in matters. Here's how the major options compare:
 | **[TaleForge](https://tale-forge.com)** | Free tier | Multi-format (novels, scripts, webtoons) | Modern UI, collaboration, word tracking, multiple export formats | Newer platform, growing feature set |
 | **Atticus** | $147 | Writing + formatting | Clean UI, great formatter | One-time cost is steep |
 | **Dabble** | $10/mo | Plotters and planners | Story notes, plot grid | Subscription model |
+| **[Quarry](https://thestoryshack.com/writer/novel-writing-software/)** | Free tier | Chapter-based drafting | Book and chapter word goals, character profiles | Requires an account |
 | **Novlr** | $10/mo | Simple novel writing | Clean, focused, auto-backup | Limited organization |
 
 ## Habit and Goal Trackers
